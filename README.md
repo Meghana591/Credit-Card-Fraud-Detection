@@ -111,11 +111,5 @@ The results show the importance of precision, recall, and F1-score when working 
 2. Upload the credit card fraud detection dataset.
 3. Run the notebook cells in order.
 4. Review the model training results and evaluation metrics.
+   
 
-## Author
-
-**Meghana Ramarao**
-
-University of Central Missouri
-
-Course: CS5720 – Deep Learning
